@@ -54,7 +54,7 @@
 
 | Проект | Описание | Стек |
 |:---|:---|:---|
-| [Hybrid Recommender System](ССЫЛКА_НА_РЕПОЗИТОРИЙ) | Гибридная рекомендательная система для социальной сети. Подготовка признаков пользователей и публикаций, генерация кандидатов и ранжирование. HitRate@5 - **0.56**. | Python, CatBoost, SQL, TF-IDF, SVD, Optuna |
+| [Hybrid Recommender System](https://github.com/grifjoe74-beep/Final_Project-Part-4) | Гибридная рекомендательная система для социальной сети. Подготовка признаков пользователей и публикаций, генерация кандидатов и ранжирование. HitRate@5 - **0.56**. | Python, CatBoost, SQL, TF-IDF, SVD, Optuna |
 | [RAG-система](https://github.com/grifjoe74-beep/rag-practice.git) | Локальный ассистент для поиска информации и ответов на вопросы по PDF и DOCX. Реализованы гибридный поиск, объединение результатов, переранжирование и переформулирование запросов. | Python, LangChain, ChromaDB, BM25, RRF, Cross-Encoder, Streamlit |
 
 ## Сейчас изучаю
