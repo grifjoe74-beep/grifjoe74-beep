@@ -36,11 +36,17 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=grifjoe74-beep&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=grifjoe74-beep&theme=github_dark" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=grifjoe74-beep&layout=compact&hide_border=true&theme=transparent" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=grifjoe74-beep&theme=github_dark" />
 
-<img src="https://streak-stats.demolab.com?user=grifjoe74-beep&theme=transparent&hide_border=true" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=grifjoe74-beep&theme=github_dark" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=grifjoe74-beep&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
